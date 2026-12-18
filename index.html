@@ -159,6 +159,7 @@
     .products-header h2 { font-size: clamp(28px,3.2vw,44px); font-weight: 900; letter-spacing: -1px; color: var(--ab-deep); margin-bottom: 12px; }
     .products-header p { font-size: 16px; color: #5E7F94; }
     .products-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1000px; margin: 0 auto; }
+    .products-grid > .pcard:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: 100%; max-width: 488px; }
     .pcard { background: var(--bg); border: 1px solid var(--border); border-radius: 28px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.22s, box-shadow 0.22s; }
     .pcard:hover { transform: translateY(-4px); box-shadow: 0 16px 48px rgba(0,0,0,0.1); }
     .pcard-banner { height: 120px; position: relative; display: flex; align-items: flex-end; padding: 0 32px; }
@@ -457,32 +458,6 @@
           </div>
         </div>
       </div>
-      <!-- 내차여기 -->
-      <div class="pcard reveal d4">
-        <div class="pcard-banner" style="background:linear-gradient(135deg,#2563EB 0%,#3B82F6 100%);">
-          <div class="pcard-icon"><img src="/mycarhere-logo.png" alt="내차여기"></div>
-          <span class="pcard-status status-soon" data-i18n="mycarhere.status">출시 예정</span>
-        </div>
-        <div class="pcard-body">
-          <p class="pcard-category cat-blue">Parking &amp; Lifestyle</p>
-          <h3 class="pcard-name" data-i18n="mycarhere.name">내차여기</h3>
-          <p class="pcard-tagline" data-i18n="mycarhere.tagline">내 차를 어디에 주차했는지, 한 번에</p>
-          <p class="pcard-desc" data-i18n="mycarhere.desc">GPS로 주차 위치를 자동 저장하고, 사진과 메모로 주차카드를 만들어요. 가족·연인과 그룹을 만들면 실시간으로 서로의 주차 위치를 확인할 수 있는 토스 미니앱.</p>
-          <div class="pcard-tags">
-            <span class="pcard-tag tag-blue" data-i18n="mycarhere.tag1">주차 위치 저장</span>
-            <span class="pcard-tag tag-blue" data-i18n="mycarhere.tag2">주차카드</span>
-            <span class="pcard-tag tag-blue" data-i18n="mycarhere.tag3">실시간 공유</span>
-            <span class="pcard-tag tag-blue" data-i18n="mycarhere.tag4">토스 미니앱</span>
-          </div>
-          <div class="pcard-footer">
-            <span class="pcard-platform">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-              Toss Mini App
-            </span>
-            <span class="pcard-release release-soon" data-i18n="mycarhere.release">⏱ 출시 예정</span>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -502,7 +477,6 @@
           <li><a href="https://tteona.kr">tteona</a></li>
           <li><a href="https://apps.apple.com/kr/app/id6757806439" data-i18n="footer.link.tk">티처스노크</a></li>
           <li><a href="#products" data-i18n="footer.link.hello">헬로</a></li>
-          <li><a href="#products" data-i18n="footer.link.mycarhere">내차여기</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -576,14 +550,8 @@
       'hello.tag1': '안부 인사', 'hello.tag2': '리워드 포인트', 'hello.tag3': '토스 미니앱', 'hello.tag4': '소셜',
       'hello.release': '✓ 출시 완료',
 
-      'mycarhere.name': '내차여기', 'mycarhere.status': '출시 예정',
-      'mycarhere.tagline': '내 차를 어디에 주차했는지, 한 번에',
-      'mycarhere.desc': 'GPS로 주차 위치를 자동 저장하고, 사진과 메모로 주차카드를 만들어요. 가족·연인과 그룹을 만들면 실시간으로 서로의 주차 위치를 확인할 수 있는 토스 미니앱.',
-      'mycarhere.tag1': '주차 위치 저장', 'mycarhere.tag2': '주차카드', 'mycarhere.tag3': '실시간 공유', 'mycarhere.tag4': '토스 미니앱',
-      'mycarhere.release': '⏱ 출시 예정',
-
       'footer.products': '제품', 'footer.legal': '법률', 'footer.link.tk': '티처스노크',
-      'footer.link.hello': '헬로', 'footer.link.mycarhere': '내차여기',
+      'footer.link.hello': '헬로',
       'footer.link.privacy': '개인정보처리방침', 'footer.link.terms': '이용약관',
       'footer.tagline': 'IDEAS IN THE AIR, SOLUTIONS ON.<br>아이디어를 서비스로 만드는 스튜디오.',
       'footer.copyright': '© 2026 AERON. All rights reserved.',
@@ -637,14 +605,8 @@
       'hello.tag1': 'Daily Greetings', 'hello.tag2': 'Reward Points', 'hello.tag3': 'Toss Mini App', 'hello.tag4': 'Social',
       'hello.release': '✓ Available Now',
 
-      'mycarhere.name': 'MyCarHere', 'mycarhere.status': 'Coming Soon',
-      'mycarhere.tagline': 'Never forget where you parked',
-      'mycarhere.desc': 'Auto-save your parking location with GPS, create parking cards with photos and memos. Create groups with family to share parking locations in real time.',
-      'mycarhere.tag1': 'Parking Location', 'mycarhere.tag2': 'Parking Cards', 'mycarhere.tag3': 'Real-time Sharing', 'mycarhere.tag4': 'Toss Mini App',
-      'mycarhere.release': '⏱ Coming Soon',
-
       'footer.products': 'Products', 'footer.legal': 'Legal', 'footer.link.tk': "Teachers' Knock",
-      'footer.link.hello': 'Hello', 'footer.link.mycarhere': 'MyCarHere',
+      'footer.link.hello': 'Hello',
       'footer.link.privacy': 'Privacy Policy', 'footer.link.terms': 'Terms of Service',
       'footer.tagline': 'IDEAS IN THE AIR, SOLUTIONS ON.<br>A studio that turns ideas into services.',
       'footer.copyright': '© 2026 AERON. All rights reserved.',

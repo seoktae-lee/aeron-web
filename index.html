@@ -131,11 +131,11 @@
     .meta-value { font-size: 15px; font-weight: 700; color: var(--ab-deep); }
 
     /* ─── CONCEPT STRIP ─── */
-    .concept-strip { background: var(--ab-deep); padding: 72px 0; }
+    .concept-strip { background: linear-gradient(180deg, #05060A 0%, #070C17 22%, #0A1A35 45%, #0E2D61 68%, #15489C 88%, #1C5EC8 100%); padding: 72px 0; }
     .concept-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(255,255,255,0.08); border-radius: 24px; overflow: hidden; }
-    .concept-item { background: var(--ab-deep); padding: 48px 40px; display: flex; flex-direction: column; gap: 16px; transition: background 0.2s; position: relative; overflow: hidden; }
+    .concept-item { background: rgba(255,255,255,0.025); padding: 48px 40px; display: flex; flex-direction: column; gap: 16px; transition: background 0.2s; position: relative; overflow: hidden; }
     .concept-item::after { content: ''; position: absolute; bottom: -40px; right: -40px; width: 120px; height: 120px; border-radius: 50%; background: rgba(255,255,255,0.03); }
-    .concept-item:hover { background: #1D4F72; }
+    .concept-item:hover { background: rgba(255,255,255,0.07); }
     .concept-num { font-size: 11px; font-weight: 700; color: var(--ab-mid); letter-spacing: 0.14em; }
     .concept-icon { width: 52px; height: 52px; border-radius: 16px; background: rgba(91,168,212,0.15); display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--ab-light); }
     .concept-word { font-size: 28px; font-weight: 900; color: #fff; letter-spacing: 0.1em; text-transform: uppercase; }
@@ -206,7 +206,7 @@
     .lang-opt.active { background: var(--ab); color: #fff; box-shadow: 0 2px 8px rgba(91,168,212,0.35); }
 
     /* ─── FOOTER ─── */
-    footer { background: var(--text); color: rgba(255,255,255,0.55); padding: 60px 0 40px; }
+    footer { background: linear-gradient(180deg, #0E2D61 0%, #0A1A35 30%, #070C17 65%, #040404 100%); color: rgba(255,255,255,0.55); padding: 60px 0 40px; }
     .footer-inner { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08); }
     .footer-logo { display: flex; align-items: center; gap: 9px; margin-bottom: 16px; }
     .footer-logo img { height: 26px; opacity: 0.9; }
@@ -471,7 +471,7 @@
   <div class="container">
     <div class="footer-inner">
       <div>
-        <div class="footer-logo"><img src="/aeron_logo_removed.png" alt="AERON"></div>
+        <div class="footer-logo"><img src="/aeron-logo.svg?v=1" alt="AERON"></div>
         <p class="footer-tagline" data-i18n="footer.tagline">IDEAS IN THE AIR, SOLUTIONS ON.<br>아이디어를 서비스로 만드는 스튜디오.</p>
         <p class="footer-contact"><a href="mailto:aeron@tteona.kr">문의하기</a></p>
       </div>
